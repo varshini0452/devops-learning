@@ -1,0 +1,8 @@
+Day 2 of Linux practice.
+The commands which i learnt till now:
+ ls- list all files
+ cd- change directory
+ chmod- change permissions
+ grep-
+ ps- list all processes
+ cat- opens the contents of a file
