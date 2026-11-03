@@ -24,4 +24,4 @@ All directories and files are stored under one root directory which is represent
 | cp | Copy file |
 | mv | Used for moving or renaming the file & directory |
 | rm | Removes the file |
-vhgvvhvg gh \n hjbdhGDUYde
+
