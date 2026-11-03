@@ -14,14 +14,14 @@ All directories and files are stored under one root directory which is represent
 
 | Command | Purpose |
 |---|---|
-| ls -l | Detail listing |
+| ls -l | Displays files in long format |
 | ls -a | Show hidden files|
-| id | Users ID & groups|
-| cd . . | Move one directory backwards |
+| id | Displays Users ID & Group ID's|
+| cd .. | Move one directory backwards |
 | cd ~ | Moves to home directory |
 | cd - | Returns to previous directory |
 | touch | Creates an empty file |
 | cp | Copy file |
-| mv | Used for moving or renaming the file & directory |
+| mv | Moves or renames the file & directories |
 | rm | Removes the file |
-
+|rm -r| Removes directories & their contents |
