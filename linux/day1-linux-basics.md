@@ -1,4 +1,6 @@
 # Day 1 - Linux Fundamentals
+Date: 02/11/2026
+Goal: Install Ubuntu on WSL2 setup, learn terminal basics, Create GitHub repo devops-learning & run few basic commands
 
 ## 1. What is Linux?
 Linux is an open-source operating system kernel.
@@ -15,9 +17,9 @@ using text-based commands.
 | whoami | Show current username |
 | date | Display date and time |
 | ls | List files and directories |
-| ls -la | List all files including hidden files |
-| cd | Change directory |
+| ls -la | List all files including hidden files, in long format |
+| cd | Takes you to your home directory |
 | mkdir | Create directory |
 | touch | Create empty file |
-| cat | Display file contents |
+| cat | Displays file contents |
 
