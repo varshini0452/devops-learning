@@ -20,7 +20,6 @@ All directories and files are stored under one root directory which is represent
 | cd .. | Move one directory backwards |
 | cd ~ | Moves to home directory |
 | cd - | Returns to previous directory |
-| touch | Creates an empty file |
 | cp | Copy file |
 | mv | Moves or renames the file & directories |
 | rm | Removes the file |
