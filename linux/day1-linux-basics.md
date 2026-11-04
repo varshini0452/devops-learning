@@ -1,6 +1,6 @@
 # Day 1 - Linux Fundamentals
-Date: 02/11/2026
-Goal: Install Ubuntu on WSL2 setup, learn terminal basics, Create GitHub repo devops-learning & run few basic commands
+**Date:** 02/11/2026
+**Goal:** Install Ubuntu on WSL2 setup, learn terminal basics, Create GitHub repo devops-learning & run few basic commands
 
 ## 1. What is Linux?
 Linux is an open-source operating system kernel.
