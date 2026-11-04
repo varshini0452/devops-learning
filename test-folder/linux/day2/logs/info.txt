@@ -1,0 +1,2 @@
+Me Sri trying overwriting and appending commands in info file
+It overwritten all the info statements with given statement

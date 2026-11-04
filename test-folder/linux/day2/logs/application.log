@@ -1,3 +1,6 @@
 INFO Application started
 ERROR Database connection failed
 INFO Application stopped
+INFO New test entry
+Hi Hello Hola
+Hello trying to combine less, pipe, redirection commands together
