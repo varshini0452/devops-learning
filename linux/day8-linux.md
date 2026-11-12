@@ -1,6 +1,7 @@
 # Day 8 – IP Addressing, Subnet Masks, CIDR and Subnet Calculations
 
-**Date:** November 12, 2026
+**Date:** November 9, 2026
+**GitHub upload date:** November 12, 2026
 
 ## Goal
 
