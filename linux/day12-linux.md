@@ -2,6 +2,8 @@
 
 **Date:** November 13, 2026
 
+**GitHub upload date:** November 15, 2026
+
 **Goal:** Learn how to monitor disk usage, memory, CPU, system performance, and Linux logs. Understand how to identify resource bottlenecks and investigate errors using monitoring commands.
 
 ## 1. Linux System Monitoring
