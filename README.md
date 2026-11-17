@@ -18,4 +18,4 @@ My 90-day DevOps learning journey.
 Projects and practical exercises completed during my learning journey.
 
 ## Current Progress
-Week 2: Linux administration and networking
+Week 3: Bash + Git/GitHub
