@@ -4,8 +4,8 @@ My 90-day DevOps learning journey.
 
 ## Learning Roadmap
 - Linux
-- Python
 - Bash and Git
+- Python
 - AWS
 - Docker
 - GitHub Actions
