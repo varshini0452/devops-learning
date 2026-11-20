@@ -1,1 +1,1 @@
-Practice session: Git branching
+Practice session: Git Merging
