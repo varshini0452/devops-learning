@@ -1,1 +1,1 @@
-Today's task: Git branches
+Today's task: Git merge conflicts
