@@ -1,1 +1,1 @@
-Today's task: Git merging
+Today's task: Git branching, merging, and conflict resolution
