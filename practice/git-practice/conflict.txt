@@ -1,1 +1,1 @@
-Environment: production
+Git practice session : Git branching, merging, git - conflict creation for git merging.
