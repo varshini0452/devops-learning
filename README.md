@@ -19,3 +19,10 @@ Projects and practical exercises completed during my learning journey.
 
 ## Current Progress
 Week 3: Bash + Git/GitHub
+
+## Learning Resources
+
+- Linux command-line practice
+- Bash scripting exercises
+- Git and GitHub documentation
+- Python learning and automation
