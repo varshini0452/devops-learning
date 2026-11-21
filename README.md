@@ -28,6 +28,13 @@ My 90-day DevOps learning journey, focusing on Linux, scripting, automation, clo
 
 **Next:** Week 4 — Python fundamentals and Project 1 development.
 
+## Learning Resources
+
+- Linux command-line practice
+- Bash scripting exercises
+- Git and GitHub documentation
+- Python learning and automation
+
 ## Learning Goal
 
 Build practical DevOps skills through structured learning, hands-on practice, and projects while maintaining documentation and version control throughout the journey.
