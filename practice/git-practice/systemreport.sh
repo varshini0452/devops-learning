@@ -15,10 +15,18 @@ echo ""
 echo "Root Disk Usage:"
 df -h /
 
+<<<<<<< HEAD
+echo "--------- System Health Check Section ---------"
+=======
 echo "--------- System Health Checking ---------"
+>>>>>>> main
 
 echo "Uptime:"
 uptime
 
+<<<<<<< HEAD
+echo "Memory usage:"
+=======
 echo "Memory Usage:"
+>>>>>>> main
 free -h
