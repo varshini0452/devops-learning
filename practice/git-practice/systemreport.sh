@@ -11,3 +11,6 @@ echo "Hostname: $(hostname)"
 
 echo "Current directory: $(pwd)"
 
+echo ""
+echo "Root Disk Usage:"
+df -h /
