@@ -14,3 +14,11 @@ echo "Current directory: $(pwd)"
 echo ""
 echo "Root Disk Usage:"
 df -h /
+
+echo "--------- System Health Checking ---------"
+
+echo "Uptime:"
+uptime
+
+echo "Memory Usage:"
+free -h
