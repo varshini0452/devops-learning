@@ -24,9 +24,9 @@ My 90-day DevOps learning journey, focusing on Linux, scripting, automation, clo
 
 ## Current Progress
 
-**Week 3:** Linux, Bash scripting, Git & GitHub fundamentals.
+**Week 4:** Python fundamentals and Project 1 development.
 
-**Next:** Week 4 — Python fundamentals and Project 1 development.
+**Next:** Week 5 — AWS fundamentals.
 
 ## Learning Resources
 
