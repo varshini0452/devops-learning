@@ -1,0 +1,5 @@
+2026-11-24 10:00:01 INFO Application started
+2026-11-24 10:00:05 ERROR Database connection failed
+2026-11-24 10:00:08 WARNING Disk usage is high
+2026-11-24 10:00:10 INFO User logged in
+2026-11-24 10:00:15 ERROR Connection timeout
