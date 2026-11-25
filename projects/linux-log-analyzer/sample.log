@@ -1,0 +1,10 @@
+INFO Application started
+INFO Configuration loaded successfully
+WARNING Disk space is getting low
+ERROR Database connection failed
+INFO User logged in
+ERROR Database connection failed
+WARNING CPU usage is high
+ERROR Timeout occurred
+INFO Application restarted
+ERROR File not found
