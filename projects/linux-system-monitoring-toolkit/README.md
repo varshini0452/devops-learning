@@ -1,139 +1,72 @@
 # Linux System Monitoring Toolkit
 
-## 📌 About the Project
+A Linux monitoring project built using Bash and Python. It checks system resources, service status and application log errors.
 
-The Linux System Monitoring Toolkit is a beginner-friendly Bash script that helps monitor the basic health of a Linux system.
+## Features
 
-It displays system information and checks CPU load, memory usage, and disk space. It also identifies whether memory and disk usage are within normal limits or have reached warning or critical levels.
+### 1. Bash Monitoring
+- CPU load average using `/proc/loadavg`
+- CPU core count using `nproc`
+- Memory usage using `/proc/meminfo`
+- Root disk usage using `df`
+- Warning and critical thresholds
 
-I built this project as part of my DevOps learning journey to practice Linux commands, Bash scripting, and system monitoring.
+### 2. Python Resource Monitoring
+- CPU utilization using `psutil`
+- Memory utilization using `psutil`
+- Disk utilization using `psutil`
 
-## 🚀 Features
+### 3. Combined Monitoring Report
+- CPU, memory and disk status
+- Linux systemd service status
+- ERROR entry count from the sample log
+- Overall health status
 
-- Displays hostname, current date, and system uptime
-- Monitors CPU load average (1, 5, and 15 minutes)
-- Displays the number of available CPU cores
-- Checks memory usage and available memory
-- Monitors disk space on the root filesystem
-- Displays NORMAL, WARNING, or CRITICAL status for memory and disk usage
-- Identifies high CPU load based on CPU core count
-- Generates a simple monitoring report in the terminal
+### Requirements
+- Linux environment
+- Python 3
+- psutil
 
-## 🛠️ Technologies Used
+Install the Python dependency:
 
-- Linux
-- Bash Scripting
-- AWK
-- Linux `/proc` filesystem
-- Git & GitHub
+```bash
+python3 -m pip install psutil
+```
 
-## 📂 Project Structure
+### Run the tools
+
+```bash
+bash projects/linux-system-monitoring-toolkit/system_monitor.sh
+
+python3 projects/linux-system-monitoring-toolkit/resource_check.py
+
+python3 projects/linux-system-monitoring-toolkit/monitoring_report.py
+
+python3 projects/linux-log-analyzer/log_analyzer.py projects/linux-log-analyzer/sample.log
+```
+
+### Project Structure
 
 ```text
 linux-system-monitoring-toolkit/
 ├── system_monitor.sh
+├── resource_check.py
+├── monitoring_report.py
 └── README.md
 ```
 
-## ▶️ How to Run
+### Concepts Practiced
+- Linux `/proc` filesystem
+- CPU load average versus CPU utilization
+- Memory and disk monitoring
+- Bash scripting and conditional statements
+- Python functions and exception handling
+- Python modules and psutil
+- Linux systemd service management
+- Log parsing and report generation
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/varshini0452/devops-learning.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
-cd devops-learning/projects/linux-system-monitoring-toolkit
-```
-
-### 3. Give execution permission
-
-```bash
-chmod +x system_monitor.sh
-```
-
-### 4. Run the script
-
-```bash
-./system_monitor.sh
-```
-
-## 📊 Monitoring Thresholds
-
-| Resource | Warning | Critical |
-|----------|---------|----------|
-| Memory Usage | 75% | 90% |
-| Disk Usage | 75% | 90% |
-
-CPU load is compared against the number of available CPU cores to identify high system load.
-
-## 📷 Sample Output
-
-```text
-==================================
-    SYSTEM MONITORING TOOLKIT
-==================================
-
-System Information
-------------------
-Hostname: linux-system
-Date: Wed Nov 25 12:00:00 IST 2026
-Uptime: up 2 hours
-
-CPU Monitoring
---------------
-CPU Load Average (1 min): 0.10
-CPU Load Average (5 min): 0.08
-CPU Load Average (15 min): 0.05
-CPU Cores: 4
-CPU Load Status: NORMAL
-
-Memory Monitoring
------------------
-Total Memory: 7600 MB
-Used Memory: 720 MB
-Available Memory: 6880 MB
-Memory Usage: 9%
-Memory Status: NORMAL
-
-Disk Monitoring
----------------
-Filesystem      Size  Used Avail Use% Mounted
-/dev/sdd       1007G   20G  937G   3% /
-
-Disk Status: NORMAL
-
-==================================
-       MONITORING COMPLETED
-==================================
-```
-
-*Note: The output values will vary depending on the system where the script is executed.*
-
-## 📚 What I Learned
-
-While building this project, I practiced:
-
-- Writing and executing Bash scripts
-- Using Linux commands such as `hostname`, `date`, `uptime`, `df`, and `nproc`
-- Reading system information from `/proc`
-- Using AWK to extract and calculate system information
-- Working with variables, conditions, and command substitution in Bash
-- Setting warning and critical thresholds
-- Using Git to track project changes
-
-## 🔮 Future Improvements
-
-- Add real CPU utilization percentage
-- Add color-coded output for alerts
-- Monitor multiple disk partitions
-- Add logging to a file
-- Add continuous monitoring mode
-- Send alerts when critical thresholds are reached
-
-## 👩‍💻 Author
-
-Built as part of my Linux and DevOps learning journey.
+### Limitations
+- The combined report checks the first available service among SSH and cron service names.
+- Log analysis assumes the log level is the first word in each line.
+- Resource thresholds are basic examples and should be adjusted for production environments.
+- Service checks require systemd.
