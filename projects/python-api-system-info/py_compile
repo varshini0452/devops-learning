@@ -1,0 +1,1 @@
+hostname = run_command(["fakecommand"])
