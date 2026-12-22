@@ -1,6 +1,6 @@
 services:
   web:
-    build: .
+    image: varshini84/flask-compose-app:1.0
     container_name: flask-web
     ports:
       - "5000:5000"
