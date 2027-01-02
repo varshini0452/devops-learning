@@ -7,10 +7,10 @@ My 90-day DevOps learning journey, focusing on Linux, scripting, automation, clo
 - ✅ Linux
 - ✅ Bash
 - ✅ Git & GitHub
-- 🔄 Python
-- ⏳ AWS
-- ⏳ Docker
-- ⏳ GitHub Actions
+- ✅ Python
+- ✅ AWS
+- ✅ Docker
+- 🔄 GitHub Actions
 - ⏳ Terraform
 - ⏳ Jenkins
 - ⏳ Kubernetes
@@ -24,9 +24,8 @@ My 90-day DevOps learning journey, focusing on Linux, scripting, automation, clo
 
 ## Current Progress
 
-**Week 4:** Python fundamentals and Project 1 development.
+**Week 7:** GitHub Actions (CI/CD).
 
-**Next:** Week 5 — AWS fundamentals.
 
 ## Learning Resources
 
