@@ -1,6 +1,5 @@
 # Day 20 – GitHub Workflow, Pull Requests and README
 
-**Date:** November 21, 2026
 
 **Goal:** Understand the GitHub collaboration workflow, create and review Pull Requests, maintain a README, resolve PR conflicts, and complete the merge workflow.
 

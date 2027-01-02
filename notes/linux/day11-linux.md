@@ -1,7 +1,5 @@
 # Day 11 – Linux SSH, SSH Key Authentication and SCP
 
-**Date:** November 12, 2026
-**GitHub upload date:** November 14, 2026 
 
 ## Goal
 

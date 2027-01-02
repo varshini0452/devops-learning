@@ -1,8 +1,6 @@
 # Day 43 – CI/CD Concepts & GitHub Actions
 
-**Date:** 14 December 2026
 
-**GitHub Upload Date:** 23 December 2026
 
 ## 1. What is CI/CD?
 

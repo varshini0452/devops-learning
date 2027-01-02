@@ -1,6 +1,5 @@
 # Day 17 – Bash Scripting: Exit Codes, Cron Jobs and Best Practices
 
-**Date:** 18/11/2026
 
 **Goal:** Understand command exit codes, schedule automated tasks using cron, write execution logs, and follow Bash scripting best practices.
 

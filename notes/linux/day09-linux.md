@@ -1,8 +1,6 @@
 # Day 9 – DNS, HTTP/HTTPS, TCP vs UDP and Ports
 
-**Date:** November 10, 2026
 
-**GitHub upload date:** November 12, 2026
 
 ## Goal
 

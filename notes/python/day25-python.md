@@ -1,6 +1,5 @@
 # Day 25 – Python JSON, Requests & Subprocess
 
-**Date:** 26 November 2026
 
 **Goal:** Understand JSON handling, REST APIs using the Requests library, and executing Linux commands from Python using Subprocess.
 

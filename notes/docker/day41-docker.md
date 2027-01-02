@@ -1,8 +1,6 @@
 # Day 41 – Docker Hub & Publishing Images
 
-**Date:** 12 December 2026
 
-**GitHub Upload Date:** 22 December 2026
 
 ## 1. What is Docker Hub?
 

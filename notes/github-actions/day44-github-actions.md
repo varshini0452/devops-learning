@@ -1,8 +1,6 @@
 # Day 44 – GitHub Actions: Jobs, Steps, Runners & CI Pipeline
 
-**Date:** 15 December 2026
 
-**GitHub Upload Date:** 28 December 2026
 
 ## 1. GitHub Actions Triggers
 

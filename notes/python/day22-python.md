@@ -1,6 +1,5 @@
 # Day 22 – Python Fundamentals: Variables, Conditions and Loops
 
-**Date:** 23 November 2026 
 
 **Goal:** Understand Python variables and data types, use conditional statements to make decisions, and use loops to repeat tasks. Apply these concepts through small DevOps-related practice scripts.
 

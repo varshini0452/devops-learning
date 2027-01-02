@@ -1,8 +1,6 @@
 # Day 30 – AWS IAM: Users, Groups, Roles & Policies
 
-**Date:** 1 December 2026
 
-**Github Upload Date:** 7 December 2026
 
 **Goal:** Understand AWS IAM users, groups, roles, policies and the principle of least privilege. Learn to create an IAM user with limited permissions and protect AWS credentials.
 

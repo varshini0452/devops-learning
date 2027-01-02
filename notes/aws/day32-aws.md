@@ -1,8 +1,6 @@
 # Day 32 – AWS S3: Buckets, Permissions & Versioning
 
-**Date:** 03 December 2026 
 
-**Github Upload Date:** 09 December 2026 
 
 **Topic:** Amazon S3, Bucket Management, Access Control, Versioning
 

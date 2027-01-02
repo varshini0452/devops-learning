@@ -1,8 +1,6 @@
 # Day 18 – Git Basics and Version Control
 
-**Date:** November 19, 2026
 
-**GitHub upload date:** November 20, 2026
 
 **Goal:** Understand Git basics, track changes, stage and commit files, synchronize work with GitHub, and maintain DevOps scripts using meaningful commits.
 

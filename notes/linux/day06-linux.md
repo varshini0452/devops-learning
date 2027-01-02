@@ -1,6 +1,5 @@
 # Day 6 – Packages, Environment Variables, PATH and SSH Basics
 
-**Date:** November 7, 2026
 
 ## Goal
 

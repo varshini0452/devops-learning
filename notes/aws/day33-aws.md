@@ -1,8 +1,6 @@
 # Day 33 – AWS VPC: Subnets, Route Tables & Internet Gateway
 
-**Date:** 4 December 2026
 
-**GitHub Upload Date:** 11 December 2026
 
 ## 1. What is Amazon VPC?
 

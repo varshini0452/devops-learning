@@ -1,8 +1,6 @@
 # Day 31 – AWS EC2: Instances, AMIs, Key Pairs & Security Groups
 
-**Date:** 2 December 2026 
 
-**GitHub Upload Date:** 8 December 2026
 
 ## 1. What is Amazon EC2?
 

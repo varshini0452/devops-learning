@@ -1,8 +1,6 @@
 # Day 15 – Bash Scripting
 
-**Date:** November 16, 2026
 
-**GitHub upload date:** November 17, 2026
 
 **Goal:** Understand Bash variables, user input, and conditional statements, and learn to write basic Bash scripts for greeting users, checking files, and identifying numbers.
 

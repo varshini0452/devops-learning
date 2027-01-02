@@ -1,6 +1,5 @@
 # Day 2 – Linux Fundamentals
 
-**Date:** 03/11/2026
 
 **Goal:** Build a practice directory tree and understand basic Linux filesystem navigation and file management commands.
 

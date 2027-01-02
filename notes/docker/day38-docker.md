@@ -1,8 +1,6 @@
 # Day 38 – Docker: Flask Application & Containerisation
 
-**Date:** 9 December 2026
 
-**GitHub Upload Date:** 18 December 2026
 
 ## 1. What is Flask?
 

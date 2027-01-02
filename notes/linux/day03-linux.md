@@ -1,6 +1,5 @@
 # Day 3 – Linux Viewing and Searching
 
-**Date:** 04/11/2026
 
 **Goal:** Learn how to view file contents, search for information, and combine commands using pipes and redirection.
 

@@ -1,6 +1,5 @@
 # Day 24 – Python Files, Exceptions & Modules
 
-**Date:** 25 November 2026
 
 **Goal:** Understand file handling, exception handling, Python modules, and apply them in the Linux Log Analyzer project.
 

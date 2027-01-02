@@ -1,6 +1,5 @@
 # Day 19 – Git Branching, Merging, Merge Conflicts and Git Ignore
 
-**Date:** November 20, 2026
 
 **Goal:** Understand Git branches, work on independent changes, merge branches, resolve merge conflicts, and ignore unnecessary files using `.gitignore`.
 

@@ -1,8 +1,6 @@
 # Day 39 – Docker: Volumes, Networks, Ports & Container Troubleshooting
 
-**Date:** 10 December 2026
 
-**GitHub Upload Date:** 20 December 2026
 
 ## 1. What are Docker Volumes?
 

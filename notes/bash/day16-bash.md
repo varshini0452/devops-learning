@@ -1,6 +1,5 @@
 # Day 16 – Bash Scripting: Loops, Functions and Backup
 
-**Date:** 17/11/2026
 
 **Goal:** Understand Bash loops, functions, script arguments, and create a backup script to automate directory backups.
 

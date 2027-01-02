@@ -1,8 +1,6 @@
 # Day 40 – Docker Compose
 
-**Date:** 11 December 2026
 
-**GitHub Upload Date:** 21 December 2026
 
 ## 1. What is Docker Compose?
 

@@ -1,8 +1,6 @@
 # Day 36 – Docker Fundamentals: Images, Containers & Nginx
 
-**Date:** 7 December 2026
 
-**GitHub Upload Date:** 16 December 2026
 
 ## 1. What is Docker?
 

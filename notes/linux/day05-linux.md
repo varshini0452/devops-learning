@@ -1,6 +1,5 @@
 # Day 5 – Linux Processes, Services and Nginx
 
-**Date:** November 6, 2026
 
 ## Goal
 To understand Linux process management, manage background services using systemctl, view system logs using journalctl, and install and manage the Nginx web server.

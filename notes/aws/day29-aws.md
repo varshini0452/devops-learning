@@ -1,8 +1,6 @@
 # Day 29 – AWS Cloud Basics, Account Security & Billing
 
-**Date:** 30 November 2026
 
-**Github Upload Date:** 7 December 2026
 
 **Goal:** Understand cloud computing, AWS Regions and Availability Zones, and learn how to secure an AWS account using MFA, budgets and billing alerts.
 

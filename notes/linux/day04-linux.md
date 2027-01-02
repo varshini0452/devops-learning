@@ -1,6 +1,5 @@
 # Day 4 – Linux Users, Groups and Permissions
 
-**Date:** 05/11/2026
 
 **Goal:** Learn how Linux manages users and groups, control file and directory access using permissions, and practise changing ownership and permissions.
 

@@ -1,8 +1,6 @@
 # Day 37 – Docker: Dockerfile, Image Layers, Build & Tags
 
-**Date:** 8 December 2026
 
-**GitHub Upload Date:** 16 December 2026
 
 ## 1. What is a Dockerfile?
 

@@ -1,8 +1,6 @@
 # Day 10 – Linux Network Debugging and Troubleshooting
 
-**Date:** November 11, 2026
 
-**GitHub upload date:** November 13, 2026
 
 ## Goal
 

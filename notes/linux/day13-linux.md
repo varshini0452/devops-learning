@@ -1,8 +1,6 @@
 # Day 13 – Linux Firewalls, Routing, Browser Networking and Troubleshooting
 
-**Date:** November 14, 2026 
 
-**GitHub upload date:** November 15, 2026
 
 **Goal:** Understand Linux firewall management, basic routing, how a browser connects to a website, and how to troubleshoot common network issues.
 

@@ -1,6 +1,5 @@
 # Day 23 – Python Lists, Dictionaries, Functions & File Handling
 
-**Date:** 24 November 2026 
 
 **Goal:** Understand Lists, Dictionaries, Functions, File Handling, String Splitting, Dictionary Counting
 

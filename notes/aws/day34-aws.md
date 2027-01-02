@@ -1,8 +1,6 @@
 # Day 34 – AWS CloudWatch Basics & AWS CLI
 
-**Date:** 5 December 2026 
 
-**Github Upload Date:** 11 December 2026 
 
 **Topics:** Amazon CloudWatch, CloudWatch Metrics, Logs, Alarms, AWS CLI
 
